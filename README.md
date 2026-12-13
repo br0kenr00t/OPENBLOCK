@@ -2,7 +2,7 @@
 
 A lightweight, open-source 3D voxel sandbox game that runs directly in your web browser—built with soul, classic charm, and **100% customizable UI**.
 
-**[▶️ Play Live in Browser](https://github.io)**
+**[▶️ Play Live in Browser](https://br0kenr00t.github.io/OPENBLOCK/)**
 
 ---
 
